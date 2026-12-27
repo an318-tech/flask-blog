@@ -1,0 +1,153 @@
+/* Задний фон сайта */
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #AB92BF, #655A7C);
+    font-family: 'Shantell Sans', cursive;
+    color: #655A7C;
+    line-height: 1.6;
+}
+
+/* Расположение основных компонентов */
+.site-header {
+    text-align: center;
+    padding: 30px 20px 10px;
+}
+
+.site-header h1 {
+    font-family: 'Shantell Sans', cursive;
+    font-size: 34px;
+    color: #FDF1E2;
+    margin: 0 0 16px;
+}
+
+.site-nav {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+.site-nav a {
+    color: #655A7C;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.site-nav a:hover {
+    color: #FDF1E2;
+    text-decoration: underline;
+}
+
+.content {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Блок "обо мне" */
+.about {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    background: rgba(253, 241, 226, 0.75);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.about article {
+    flex: 1;
+}
+
+.about h2, #progress h2 {
+    font-family: 'Shantell Sans', cursive;
+    font-size: 26px;
+    color: #655A7C;
+    margin-top: 0;
+}
+
+.about p,
+.about article p {
+    font-size: 17px;
+}
+
+.avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #655A7C;
+    flex-shrink: 0;
+}
+
+/* Таблица прогресса */
+.table-wrapper {
+    overflow-x: auto;
+    background: rgba(253, 241, 226, 0.75);
+    border-radius: 16px;
+    padding: 12px;
+}
+
+.progress-table {
+    width: 100%;
+    min-width: 860px;
+    border-collapse: collapse;
+    font-size: 15px;
+    text-align: center;
+}
+
+.progress-table th {
+    font-family: 'Shantell Sans', cursive;
+    font-size: 16px;
+    background: #AB92BF;
+    color: #655A7C;
+    padding: 12px 10px;
+    border: 1px solid #655A7C;
+}
+
+.progress-table td {
+    padding: 12px 10px;
+    border: 1px solid #655A7C;
+    font-size: 15px;
+}
+
+.progress-table tbody tr:first-child td:first-child,
+.progress-table tbody tr:nth-child(2) td:first-child {
+    font-weight: bold;
+    background: #AB92BF;
+}
+
+.progress-table tbody tr:nth-child(3) td:first-child {
+    font-weight: bold;
+    background: #b7a1c9;
+    text-align: left;
+}
+
+/* Подвал */
+.site-footer {
+    text-align: center;
+    padding: 24px 20px 34px;
+    margin-top: 30px;
+    background: rgba(253, 241, 226, 0.6);
+}
+
+.site-footer h3 {
+    font-family: 'Shantell Sans', cursive;
+    font-size: 22px;
+    color: #FDF1E2;
+    margin: 0 0 8px;
+}
+
+.site-footer a {
+    color: #655A7C;
+    font-weight: bold;
+}
+
+/* Адаптивность */
+@media (max-width: 640px) {
+    .about {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}

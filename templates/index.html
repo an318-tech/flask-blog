@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой блог - достижения и навыки</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <h1>Блог начинающего программиста</h1>
+        <nav class="site-nav">
+            <a href="#about">Обо мне</a>
+            <a href="#progress">Мои успехи</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="content">
+        <section id="about" class="about">
+            <img src="{{ url_for('static', filename='images/avatar.svg') }}"
+                alt="Аватар автора" class="avatar" width="180" height="180">
+            <article>
+                <h2>Привет, я Анна!</h2>
+                <p>
+                    Учусь на программиста и осваиваю веб-разработку.
+                    Этот блог я создала, чтобы <strong>делиться достижениями</strong>,
+                    новыми навыками и прогрессом в учебе.
+                </p>
+                <p>
+                    Сейчас активно изучаю <em>фреймворк Flask</em>,
+                    а также HTML и CSS - эта страница и есть результат!
+                </p>
+            </article>
+        </section>
+
+        <section id="progress">
+            <h2>Мой прогресс по дисциплине</h2>
+            <div class="table-wrapper">
+                <table class="progress-table">
+                    <thead>
+                        <tr>
+                            <th>Тема</th>
+                            <th>Основы синтаксиса языка программирования Python</th>
+                            <th>Система контроля версий Git</th>
+                            <th>Базы данных</th>
+                            <th>Алгоритмы и структуры данных</th>
+                            <th>Фреймворк Flask</th>
+                            <th>HTML и CSS</th>
+                            <th>Итоговая аттестация</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Процент выполнения темы</td>
+                            <td>100%</td>
+                            <td>100%</td>
+                            <td>100%</td>
+                            <td>100%</td>
+                            <td>В процессе</td>
+                            <td>в процессе</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Процент выполнения ДЗ</td>
+                            <td>100%</td>
+                            <td>100%</td>
+                            <td>100%</td>
+                            <td>100%</td>
+                            <td>в процессе</td>
+                            <td>в процессе</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>Комментарии к теме</td>
+                            <td>Зачтено, 100 из 100, сертификат получен</td>
+                            <td>Зачтено, 100 из 100, сертификат получен</td>
+                            <td>Зачтено, 100 из 100, сертификат получен</td>
+                            <td>Зачтено, 100 из 100, сертификат получен</td>
+                            <td>Курс прохожу, зачёт будет выставлен по завершении</td>
+                            <td>Курс прохожу</td>
+                            <td>Предстоит в конце обучения</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts" class="site-footer">
+        <h3>Связаться со мной</h3>
+        <p>Пишите на почту: <a href="mailto:annanikonova318@gmail.com">annanikonova318@gmail.com</a></p>
+        <p>&copy; 2026 Мой блог</p>
+    </footer>
+</body>
+</html>
