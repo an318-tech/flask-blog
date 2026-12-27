@@ -3,7 +3,7 @@ body {
     margin: 0;
     background: linear-gradient(135deg, #AB92BF, #655A7C);
     font-family: 'Shantell Sans', cursive;
-    color: #655A7C;
+    color: #58355E;
     line-height: 1.6;
 }
 
@@ -28,14 +28,14 @@ body {
 }
 
 .site-nav a {
-    color: #655A7C;
+    color: #58355E;
     text-decoration: none;
     font-size: 18px;
     font-weight: bold;
 }
 
 .site-nav a:hover {
-    color: #FDF1E2;
+    color: #fdfdc9;
     text-decoration: underline;
 }
 
@@ -62,7 +62,7 @@ body {
 .about h2, #progress h2 {
     font-family: 'Shantell Sans', cursive;
     font-size: 26px;
-    color: #655A7C;
+    color: #58355E;
     margin-top: 0;
 }
 
@@ -100,7 +100,7 @@ body {
     font-family: 'Shantell Sans', cursive;
     font-size: 16px;
     background: #AB92BF;
-    color: #655A7C;
+    color: #58355E;
     padding: 12px 10px;
     border: 1px solid #655A7C;
 }
@@ -128,7 +128,7 @@ body {
     text-align: center;
     padding: 24px 20px 34px;
     margin-top: 30px;
-    background: rgba(253, 241, 226, 0.6);
+    background: rgba(253, 241, 226, 0.47);
 }
 
 .site-footer h3 {
@@ -139,7 +139,7 @@ body {
 }
 
 .site-footer a {
-    color: #655A7C;
+    color: #fce6e8;
     font-weight: bold;
 }
 
