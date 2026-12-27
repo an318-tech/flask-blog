@@ -14,7 +14,6 @@ body {
 }
 
 .site-header h1 {
-    font-family: 'Shantell Sans', cursive;
     font-size: 34px;
     color: #FDF1E2;
     margin: 0 0 16px;
@@ -60,14 +59,12 @@ body {
 }
 
 .about h2, #progress h2 {
-    font-family: 'Shantell Sans', cursive;
     font-size: 26px;
     color: #58355E;
     margin-top: 0;
 }
 
-.about p,
-.about article p {
+.about p {
     font-size: 17px;
 }
 
@@ -97,7 +94,6 @@ body {
 }
 
 .progress-table th {
-    font-family: 'Shantell Sans', cursive;
     font-size: 16px;
     background: #AB92BF;
     color: #58355E;
@@ -108,7 +104,6 @@ body {
 .progress-table td {
     padding: 12px 10px;
     border: 1px solid #655A7C;
-    font-size: 15px;
 }
 
 .progress-table tbody tr:first-child td:first-child,
@@ -132,14 +127,13 @@ body {
 }
 
 .site-footer h3 {
-    font-family: 'Shantell Sans', cursive;
     font-size: 22px;
     color: #FDF1E2;
     margin: 0 0 8px;
 }
 
 .site-footer a {
-    color: #fce6e8;
+    color: #fedfe2;
     font-weight: bold;
 }
 
